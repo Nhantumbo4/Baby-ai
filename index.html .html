@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baby Content AI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', Arial, sans-serif;
+      background: linear-gradient(to bottom, #fceabb, #f8b500);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background-color: #fff4d6;
+      padding: 30px 15px;
+      border-bottom: 4px solid #f8b500;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 0.2em;
+      color: #f88c00;
+    }
+
+    h2 {
+      font-size: 1.5em;
+      color: #777;
+    }
+
+    #startBtn {
+      background-color: #ffb347;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border-radius: 12px;
+      margin: 20px;
+      cursor: pointer;
+    }
+
+    #startBtn:hover {
+      background-color: #ff9933;
+    }
+
+    #log-output {
+      width: 90%;
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      text-align: left;
+      margin-bottom: 40px;
+      font-family: monospace;
+      white-space: pre-wrap;
+    }
+
+    footer {
+      padding: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.2em; }
+      h2 { font-size: 1.2em; }
+      #startBtn { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Baby Content AI</h1>
+    <h2>Crie e poste vídeos infantis automaticamente!</h2>
+  </header>
+
+  <button id="startBtn">🚀 Iniciar Pipeline</button>
+
+  <div id="log-output">
+    Esperando iniciar o pipeline...
+  </div>
+
+  <footer>
+    Desenvolvido com ❤️ para conteúdos infantis | BabyContentAI © 2025
+  </footer>
+
+  <script>
+    const btn = document.getElementById('startBtn');
+    const log = document.getElementById('log-output');
+
+    const fakeLogs = [
+      "[INFO] Iniciando pipeline de geração de vídeo...",
+      "[INFO] Gerando história para bebê...",
+      "[INFO] Adicionando narração...",
+      "[INFO] Renderizando vídeo final...",
+      "[INFO] Publicando no YouTube...",
+      "[INFO] Publicando no TikTok...",
+      "[SUCESSO] Pipeline concluído com sucesso!"
+    ];
+
+    btn.onclick = () => {
+      log.textContent = "";
+      let index = 0;
+      const interval = setInterval(() => {
+        if (index < fakeLogs.length) {
+          log.textContent += fakeLogs[index] + "\n";
+          index++;
+        } else {
+          clearInterval(interval);
+        }
+      }, 1000);
+    };
+  </script>
+
+</body>
+</html>
